@@ -1,0 +1,3242 @@
+[
+    {
+        "color": "1450 Pink",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-274",
+        "variant_id": 21074,
+        "price": "$11.28",
+        "stock": 6
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-275",
+        "variant_id": 21075,
+        "price": "$19.35",
+        "stock": 11
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-276",
+        "variant_id": 21076,
+        "price": "$32.43",
+        "stock": 3
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-277",
+        "variant_id": 21077,
+        "price": "$26.19",
+        "stock": 5
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-278",
+        "variant_id": 21078,
+        "price": "$32.43",
+        "stock": 3
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-279",
+        "variant_id": 21079,
+        "price": "$44.03",
+        "stock": 2
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-280",
+        "variant_id": 21080,
+        "price": "$55.04",
+        "stock": 3
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A40",
+        "variant_id": 21081,
+        "price": "$170.05",
+        "stock": 4
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-281",
+        "variant_id": 21082,
+        "price": "$15.66",
+        "stock": 4
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-282",
+        "variant_id": 21083,
+        "price": "$26.39",
+        "stock": 3
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-283",
+        "variant_id": 21084,
+        "price": "$44.37",
+        "stock": 3
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-284",
+        "variant_id": 21085,
+        "price": "$35.68",
+        "stock": 6
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-285",
+        "variant_id": 21086,
+        "price": "$44.37",
+        "stock": 3
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-286",
+        "variant_id": 21087,
+        "price": "$60.93",
+        "stock": 5
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-287",
+        "variant_id": 21088,
+        "price": "$76.98",
+        "stock": 3
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A41",
+        "variant_id": 21089,
+        "price": "$257.68",
+        "stock": 4
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-288",
+        "variant_id": 21090,
+        "price": "$18.47",
+        "stock": 0
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-289",
+        "variant_id": 21091,
+        "price": "$30.98",
+        "stock": 0
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-290",
+        "variant_id": 21092,
+        "price": "$52.45",
+        "stock": 0
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-291",
+        "variant_id": 21093,
+        "price": "$42.01",
+        "stock": 0
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-292",
+        "variant_id": 21094,
+        "price": "$52.45",
+        "stock": 0
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-293",
+        "variant_id": 21095,
+        "price": "$72.58",
+        "stock": 0
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-294",
+        "variant_id": 21096,
+        "price": "$92.26",
+        "stock": 0
+    },
+    {
+        "color": "1450 Pink",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A42",
+        "variant_id": 21097,
+        "price": "$319.86",
+        "stock": 0
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-001",
+        "variant_id": 19100,
+        "price": "$10.00",
+        "stock": 23
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-002",
+        "variant_id": 19104,
+        "price": "$17.30",
+        "stock": 2
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-003",
+        "variant_id": 19108,
+        "price": "$29.06",
+        "stock": 3
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-004",
+        "variant_id": 19112,
+        "price": "$23.47",
+        "stock": 6
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-005",
+        "variant_id": 19119,
+        "price": "$29.06",
+        "stock": 7
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-006",
+        "variant_id": 19122,
+        "price": "$39.35",
+        "stock": 8
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-007",
+        "variant_id": 19126,
+        "price": "$49.05",
+        "stock": 1
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A01",
+        "variant_id": 18703,
+        "price": "$146.73",
+        "stock": 4
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-008",
+        "variant_id": 19130,
+        "price": "$13.96",
+        "stock": 5
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-009",
+        "variant_id": 19134,
+        "price": "$23.65",
+        "stock": 7
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-010",
+        "variant_id": 19138,
+        "price": "$39.66",
+        "stock": 1
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-011",
+        "variant_id": 19142,
+        "price": "$31.96",
+        "stock": 4
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-012",
+        "variant_id": 19146,
+        "price": "$39.66",
+        "stock": 2
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-013",
+        "variant_id": 19150,
+        "price": "$54.20",
+        "stock": 6
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-014",
+        "variant_id": 19155,
+        "price": "$68.22",
+        "stock": 5
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A02",
+        "variant_id": 18704,
+        "price": "$222.34",
+        "stock": 12
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-015",
+        "variant_id": 19159,
+        "price": "$16.49",
+        "stock": 36
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-016",
+        "variant_id": 19163,
+        "price": "$27.74",
+        "stock": 3
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-017",
+        "variant_id": 19167,
+        "price": "$46.73",
+        "stock": 0
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-018",
+        "variant_id": 19171,
+        "price": "$37.54",
+        "stock": 7
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-019",
+        "variant_id": 19175,
+        "price": "$46.73",
+        "stock": 2
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-020",
+        "variant_id": 19179,
+        "price": "$64.32",
+        "stock": 9
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-021",
+        "variant_id": 19183,
+        "price": "$81.42",
+        "stock": 2
+    },
+    {
+        "color": "2423 Red",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A03",
+        "variant_id": 18705,
+        "price": "$275.68",
+        "stock": 5
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-022",
+        "variant_id": 19187,
+        "price": "$10.00",
+        "stock": 25
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-023",
+        "variant_id": 19190,
+        "price": "$17.30",
+        "stock": 11
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-024",
+        "variant_id": 19194,
+        "price": "$29.06",
+        "stock": 3
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-025",
+        "variant_id": 19198,
+        "price": "$23.47",
+        "stock": 5
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-026",
+        "variant_id": 19202,
+        "price": "$29.06",
+        "stock": 5
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-027",
+        "variant_id": 19206,
+        "price": "$39.35",
+        "stock": 16
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-028",
+        "variant_id": 19210,
+        "price": "$49.05",
+        "stock": 6
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A04",
+        "variant_id": 18707,
+        "price": "$146.73",
+        "stock": 3
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-029",
+        "variant_id": 19214,
+        "price": "$13.96",
+        "stock": 30
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-030",
+        "variant_id": 19218,
+        "price": "$23.65",
+        "stock": 39
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-031",
+        "variant_id": 19222,
+        "price": "$39.66",
+        "stock": 30
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-032",
+        "variant_id": 19226,
+        "price": "$31.96",
+        "stock": 1
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-033",
+        "variant_id": 19230,
+        "price": "$39.66",
+        "stock": 16
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-034",
+        "variant_id": 19234,
+        "price": "$54.20",
+        "stock": 16
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-035",
+        "variant_id": 19238,
+        "price": "$68.22",
+        "stock": 20
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A05",
+        "variant_id": 18709,
+        "price": "$222.34",
+        "stock": 4
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-036",
+        "variant_id": 19241,
+        "price": "$16.49",
+        "stock": 13
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-037",
+        "variant_id": 19245,
+        "price": "$27.74",
+        "stock": 11
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-038",
+        "variant_id": 19248,
+        "price": "$46.73",
+        "stock": 6
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-039",
+        "variant_id": 19252,
+        "price": "$37.54",
+        "stock": 18
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-040",
+        "variant_id": 19256,
+        "price": "$46.73",
+        "stock": 5
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-041",
+        "variant_id": 19261,
+        "price": "$64.32",
+        "stock": 1
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-042",
+        "variant_id": 19264,
+        "price": "$81.42",
+        "stock": 5
+    },
+    {
+        "color": "2422 Amber",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A06",
+        "variant_id": 18712,
+        "price": "$275.68",
+        "stock": 4
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-043",
+        "variant_id": 19268,
+        "price": "$10.00",
+        "stock": 34
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-044",
+        "variant_id": 19272,
+        "price": "$17.30",
+        "stock": 20
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-045",
+        "variant_id": 19276,
+        "price": "$29.06",
+        "stock": 8
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-046",
+        "variant_id": 19280,
+        "price": "$23.47",
+        "stock": 12
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-047",
+        "variant_id": 19284,
+        "price": "$29.06",
+        "stock": 2
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-048",
+        "variant_id": 19288,
+        "price": "$39.35",
+        "stock": 5
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-049",
+        "variant_id": 19292,
+        "price": "$49.05",
+        "stock": 5
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A07",
+        "variant_id": 18715,
+        "price": "$146.73",
+        "stock": 15
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-050",
+        "variant_id": 19296,
+        "price": "$13.96",
+        "stock": 1
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-051",
+        "variant_id": 19300,
+        "price": "$23.65",
+        "stock": 10
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-052",
+        "variant_id": 19304,
+        "price": "$39.66",
+        "stock": 2
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-053",
+        "variant_id": 19308,
+        "price": "$31.96",
+        "stock": 5
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-054",
+        "variant_id": 19313,
+        "price": "$39.66",
+        "stock": 6
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-055",
+        "variant_id": 19316,
+        "price": "$54.20",
+        "stock": 1
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-056",
+        "variant_id": 19320,
+        "price": "$68.22",
+        "stock": 2
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A08",
+        "variant_id": 18719,
+        "price": "$222.34",
+        "stock": 11
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-057",
+        "variant_id": 19324,
+        "price": "$16.49",
+        "stock": 4
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-058",
+        "variant_id": 19328,
+        "price": "$27.74",
+        "stock": 10
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-059",
+        "variant_id": 19332,
+        "price": "$46.73",
+        "stock": 2
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-060",
+        "variant_id": 19336,
+        "price": "$37.54",
+        "stock": 6
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-061",
+        "variant_id": 19340,
+        "price": "$46.73",
+        "stock": 6
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-062",
+        "variant_id": 19343,
+        "price": "$64.32",
+        "stock": 7
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-063",
+        "variant_id": 19347,
+        "price": "$81.42",
+        "stock": 2
+    },
+    {
+        "color": "2208 Yellow",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A09",
+        "variant_id": 18722,
+        "price": "$275.68",
+        "stock": 18
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-064",
+        "variant_id": 19351,
+        "price": "$10.00",
+        "stock": 25
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-065",
+        "variant_id": 19355,
+        "price": "$17.30",
+        "stock": 22
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-066",
+        "variant_id": 19360,
+        "price": "$29.06",
+        "stock": 1
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-067",
+        "variant_id": 19365,
+        "price": "$23.47",
+        "stock": 4
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-068",
+        "variant_id": 19368,
+        "price": "$29.06",
+        "stock": 11
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-069",
+        "variant_id": 19375,
+        "price": "$39.35",
+        "stock": 6
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-070",
+        "variant_id": 19379,
+        "price": "$49.05",
+        "stock": 2
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A10",
+        "variant_id": 18726,
+        "price": "$146.73",
+        "stock": 2
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-071",
+        "variant_id": 19383,
+        "price": "$13.96",
+        "stock": 4
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-072",
+        "variant_id": 19387,
+        "price": "$23.65",
+        "stock": 11
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-073",
+        "variant_id": 19391,
+        "price": "$39.66",
+        "stock": 1
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-074",
+        "variant_id": 19395,
+        "price": "$31.96",
+        "stock": 6
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-075",
+        "variant_id": 19399,
+        "price": "$39.66",
+        "stock": 7
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-076",
+        "variant_id": 19403,
+        "price": "$54.20",
+        "stock": 8
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-077",
+        "variant_id": 19407,
+        "price": "$68.22",
+        "stock": 8
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A11",
+        "variant_id": 18730,
+        "price": "$222.34",
+        "stock": 12
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-078",
+        "variant_id": 19411,
+        "price": "$16.49",
+        "stock": 8
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-079",
+        "variant_id": 19415,
+        "price": "$27.74",
+        "stock": 12
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-080",
+        "variant_id": 19419,
+        "price": "$46.73",
+        "stock": 7
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-081",
+        "variant_id": 19423,
+        "price": "$37.54",
+        "stock": 4
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-082",
+        "variant_id": 19427,
+        "price": "$46.73",
+        "stock": 4
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-083",
+        "variant_id": 19431,
+        "price": "$64.32",
+        "stock": 9
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-084",
+        "variant_id": 19435,
+        "price": "$81.42",
+        "stock": 2
+    },
+    {
+        "color": "2092 Green",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A12",
+        "variant_id": 18734,
+        "price": "$275.68",
+        "stock": 14
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-253",
+        "variant_id": 18809,
+        "price": "$10.00",
+        "stock": 17
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-254",
+        "variant_id": 18813,
+        "price": "$17.30",
+        "stock": 3
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-255",
+        "variant_id": 18817,
+        "price": "$29.06",
+        "stock": 2
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-256",
+        "variant_id": 18821,
+        "price": "$23.47",
+        "stock": 6
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-257",
+        "variant_id": 18824,
+        "price": "$29.06",
+        "stock": 7
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-258",
+        "variant_id": 18828,
+        "price": "$39.35",
+        "stock": 5
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-259",
+        "variant_id": 18832,
+        "price": "$49.05",
+        "stock": 3
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A37",
+        "variant_id": 18836,
+        "price": "$146.73",
+        "stock": 2
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-260",
+        "variant_id": 18840,
+        "price": "$13.96",
+        "stock": 7
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-261",
+        "variant_id": 18844,
+        "price": "$23.65",
+        "stock": 11
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-262",
+        "variant_id": 18848,
+        "price": "$39.66",
+        "stock": 1
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-263",
+        "variant_id": 18852,
+        "price": "$31.96",
+        "stock": 4
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-264",
+        "variant_id": 18856,
+        "price": "$39.66",
+        "stock": 6
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-265",
+        "variant_id": 18860,
+        "price": "$54.20",
+        "stock": 3
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-266",
+        "variant_id": 18865,
+        "price": "$68.22",
+        "stock": 2
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A38",
+        "variant_id": 18869,
+        "price": "$222.34",
+        "stock": 0
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-267",
+        "variant_id": 18873,
+        "price": "$16.49",
+        "stock": 26
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-268",
+        "variant_id": 18877,
+        "price": "$27.74",
+        "stock": 12
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-269",
+        "variant_id": 18880,
+        "price": "$46.73",
+        "stock": 5
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-270",
+        "variant_id": 18883,
+        "price": "$37.54",
+        "stock": 9
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-271",
+        "variant_id": 18888,
+        "price": "$46.73",
+        "stock": 4
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-272",
+        "variant_id": 18892,
+        "price": "$64.32",
+        "stock": 1
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-273",
+        "variant_id": 18897,
+        "price": "$81.42",
+        "stock": 3
+    },
+    {
+        "color": "3030 Green",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A39",
+        "variant_id": 18901,
+        "price": "$275.68",
+        "stock": 5
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-295",
+        "variant_id": 21098,
+        "price": "$11.28",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-296",
+        "variant_id": 21099,
+        "price": "$19.35",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-297",
+        "variant_id": 21100,
+        "price": "$32.43",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-298",
+        "variant_id": 21101,
+        "price": "$26.19",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-299",
+        "variant_id": 21102,
+        "price": "$32.43",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-300",
+        "variant_id": 21103,
+        "price": "$44.03",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-301",
+        "variant_id": 21104,
+        "price": "$55.04",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A43",
+        "variant_id": 21105,
+        "price": "$170.05",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-302",
+        "variant_id": 21106,
+        "price": "$15.66",
+        "stock": 3
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-303",
+        "variant_id": 21107,
+        "price": "$26.39",
+        "stock": 2
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-304",
+        "variant_id": 21108,
+        "price": "$44.37",
+        "stock": 3
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-305",
+        "variant_id": 21109,
+        "price": "$35.68",
+        "stock": 6
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-306",
+        "variant_id": 21110,
+        "price": "$44.37",
+        "stock": 11
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-307",
+        "variant_id": 21111,
+        "price": "$60.93",
+        "stock": 3
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-308",
+        "variant_id": 21112,
+        "price": "$76.98",
+        "stock": 3
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A44",
+        "variant_id": 21113,
+        "price": "$257.68",
+        "stock": 3
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-309",
+        "variant_id": 21114,
+        "price": "$18.47",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-310",
+        "variant_id": 21115,
+        "price": "$30.98",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-311",
+        "variant_id": 21116,
+        "price": "$52.45",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-312",
+        "variant_id": 21117,
+        "price": "$42.01",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-313",
+        "variant_id": 21118,
+        "price": "$52.45",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-314",
+        "variant_id": 21119,
+        "price": "$72.58",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-315",
+        "variant_id": 21120,
+        "price": "$92.26",
+        "stock": 0
+    },
+    {
+        "color": "2120 Teal",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A45",
+        "variant_id": 21121,
+        "price": "$319.86",
+        "stock": 0
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-106",
+        "variant_id": 19527,
+        "price": "$10.00",
+        "stock": 20
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-107",
+        "variant_id": 19531,
+        "price": "$17.30",
+        "stock": 10
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-108",
+        "variant_id": 19535,
+        "price": "$29.06",
+        "stock": 8
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-109",
+        "variant_id": 19539,
+        "price": "$23.47",
+        "stock": 5
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-110",
+        "variant_id": 19543,
+        "price": "$29.06",
+        "stock": 10
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-111",
+        "variant_id": 19548,
+        "price": "$39.35",
+        "stock": 10
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-112",
+        "variant_id": 19552,
+        "price": "$49.05",
+        "stock": 6
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A16",
+        "variant_id": 18750,
+        "price": "$146.73",
+        "stock": 6
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-113",
+        "variant_id": 19556,
+        "price": "$13.96",
+        "stock": 30
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-114",
+        "variant_id": 19560,
+        "price": "$23.65",
+        "stock": 13
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-115",
+        "variant_id": 19563,
+        "price": "$39.66",
+        "stock": 4
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-116",
+        "variant_id": 19567,
+        "price": "$31.96",
+        "stock": 7
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-117",
+        "variant_id": 19571,
+        "price": "$39.66",
+        "stock": 2
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-118",
+        "variant_id": 19575,
+        "price": "$54.20",
+        "stock": 4
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-119",
+        "variant_id": 19579,
+        "price": "$68.22",
+        "stock": 4
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A17",
+        "variant_id": 18754,
+        "price": "$222.34",
+        "stock": 2
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-120",
+        "variant_id": 19582,
+        "price": "$16.49",
+        "stock": 29
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-121",
+        "variant_id": 19586,
+        "price": "$27.74",
+        "stock": 20
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-122",
+        "variant_id": 19590,
+        "price": "$46.73",
+        "stock": 8
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-123",
+        "variant_id": 19594,
+        "price": "$37.54",
+        "stock": 4
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-124",
+        "variant_id": 19598,
+        "price": "$46.73",
+        "stock": 3
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-125",
+        "variant_id": 19602,
+        "price": "$64.32",
+        "stock": 10
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-126",
+        "variant_id": 19605,
+        "price": "$81.42",
+        "stock": 8
+    },
+    {
+        "color": "2069 Blue",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A18",
+        "variant_id": 18758,
+        "price": "$275.68",
+        "stock": 9
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-085",
+        "variant_id": 19440,
+        "price": "$10.00",
+        "stock": 15
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-086",
+        "variant_id": 19445,
+        "price": "$17.30",
+        "stock": 12
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-087",
+        "variant_id": 19450,
+        "price": "$29.06",
+        "stock": 1
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-088",
+        "variant_id": 19454,
+        "price": "$23.47",
+        "stock": 7
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-089",
+        "variant_id": 19458,
+        "price": "$29.06",
+        "stock": 1
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-090",
+        "variant_id": 19462,
+        "price": "$39.35",
+        "stock": 3
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-091",
+        "variant_id": 19466,
+        "price": "$49.05",
+        "stock": 3
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A13",
+        "variant_id": 18738,
+        "price": "$146.73",
+        "stock": 7
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-092",
+        "variant_id": 19471,
+        "price": "$13.96",
+        "stock": 27
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-093",
+        "variant_id": 19476,
+        "price": "$23.65",
+        "stock": 5
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-094",
+        "variant_id": 19480,
+        "price": "$39.66",
+        "stock": 7
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-095",
+        "variant_id": 19484,
+        "price": "$31.96",
+        "stock": 3
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-096",
+        "variant_id": 19488,
+        "price": "$39.66",
+        "stock": 4
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-097",
+        "variant_id": 19492,
+        "price": "$54.20",
+        "stock": 1
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-098",
+        "variant_id": 19495,
+        "price": "$68.22",
+        "stock": 3
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A14",
+        "variant_id": 18742,
+        "price": "$222.34",
+        "stock": 3
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-099",
+        "variant_id": 19499,
+        "price": "$16.49",
+        "stock": 14
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-100",
+        "variant_id": 19503,
+        "price": "$27.74",
+        "stock": 31
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-101",
+        "variant_id": 19507,
+        "price": "$46.73",
+        "stock": 4
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-102",
+        "variant_id": 19511,
+        "price": "$37.54",
+        "stock": 10
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-103",
+        "variant_id": 19515,
+        "price": "$46.73",
+        "stock": 8
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-104",
+        "variant_id": 19519,
+        "price": "$64.32",
+        "stock": 8
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-105",
+        "variant_id": 19523,
+        "price": "$81.42",
+        "stock": 6
+    },
+    {
+        "color": "2424 Blue",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A15",
+        "variant_id": 18746,
+        "price": "$275.68",
+        "stock": 5
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-211",
+        "variant_id": 18905,
+        "price": "$10.00",
+        "stock": 7
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-212",
+        "variant_id": 18909,
+        "price": "$17.30",
+        "stock": 2
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-213",
+        "variant_id": 18913,
+        "price": "$29.06",
+        "stock": 6
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-214",
+        "variant_id": 18919,
+        "price": "$23.47",
+        "stock": 3
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-215",
+        "variant_id": 18922,
+        "price": "$29.06",
+        "stock": 7
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-216",
+        "variant_id": 18926,
+        "price": "$39.35",
+        "stock": 9
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-217",
+        "variant_id": 18930,
+        "price": "$49.05",
+        "stock": 2
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A31",
+        "variant_id": 18935,
+        "price": "$146.73",
+        "stock": 8
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-218",
+        "variant_id": 18939,
+        "price": "$13.96",
+        "stock": 30
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-219",
+        "variant_id": 18942,
+        "price": "$23.65",
+        "stock": 14
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-220",
+        "variant_id": 18946,
+        "price": "$39.66",
+        "stock": 2
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-221",
+        "variant_id": 18950,
+        "price": "$31.96",
+        "stock": 8
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-222",
+        "variant_id": 18954,
+        "price": "$39.66",
+        "stock": 4
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-223",
+        "variant_id": 18958,
+        "price": "$54.20",
+        "stock": 2
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-224",
+        "variant_id": 18962,
+        "price": "$68.22",
+        "stock": 8
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A32",
+        "variant_id": 18966,
+        "price": "$222.34",
+        "stock": 0
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-225",
+        "variant_id": 18970,
+        "price": "$16.49",
+        "stock": 28
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-226",
+        "variant_id": 18975,
+        "price": "$27.74",
+        "stock": 4
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-227",
+        "variant_id": 18979,
+        "price": "$46.73",
+        "stock": 6
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-228",
+        "variant_id": 18984,
+        "price": "$37.54",
+        "stock": 9
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-229",
+        "variant_id": 18988,
+        "price": "$46.73",
+        "stock": 1
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-230",
+        "variant_id": 18992,
+        "price": "$64.32",
+        "stock": 4
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-231",
+        "variant_id": 18996,
+        "price": "$81.42",
+        "stock": 3
+    },
+    {
+        "color": "1020 Purple",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A33",
+        "variant_id": 19000,
+        "price": "$275.68",
+        "stock": 14
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-148",
+        "variant_id": 19696,
+        "price": "$10.00",
+        "stock": 18
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-149",
+        "variant_id": 19700,
+        "price": "$17.30",
+        "stock": 5
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-150",
+        "variant_id": 19704,
+        "price": "$29.06",
+        "stock": 3
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-151",
+        "variant_id": 19708,
+        "price": "$23.47",
+        "stock": 14
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-152",
+        "variant_id": 19712,
+        "price": "$29.06",
+        "stock": 7
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-153",
+        "variant_id": 19716,
+        "price": "$39.35",
+        "stock": 8
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-154",
+        "variant_id": 19720,
+        "price": "$49.05",
+        "stock": 1
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A22",
+        "variant_id": 18774,
+        "price": "$146.73",
+        "stock": 9
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-155",
+        "variant_id": 19725,
+        "price": "$13.96",
+        "stock": 14
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-156",
+        "variant_id": 19729,
+        "price": "$23.65",
+        "stock": 7
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-157",
+        "variant_id": 19734,
+        "price": "$39.66",
+        "stock": 1
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-158",
+        "variant_id": 19738,
+        "price": "$31.96",
+        "stock": 7
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-159",
+        "variant_id": 19742,
+        "price": "$39.66",
+        "stock": 8
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-160",
+        "variant_id": 19744,
+        "price": "$54.20",
+        "stock": 9
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-161",
+        "variant_id": 19750,
+        "price": "$68.22",
+        "stock": 4
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A23",
+        "variant_id": 18778,
+        "price": "$222.34",
+        "stock": 5
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-162",
+        "variant_id": 19754,
+        "price": "$16.49",
+        "stock": 4
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-163",
+        "variant_id": 19758,
+        "price": "$27.74",
+        "stock": 2
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-164",
+        "variant_id": 19762,
+        "price": "$46.73",
+        "stock": 10
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-165",
+        "variant_id": 19766,
+        "price": "$37.54",
+        "stock": 8
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-166",
+        "variant_id": 19770,
+        "price": "$46.73",
+        "stock": 10
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-167",
+        "variant_id": 19775,
+        "price": "$64.32",
+        "stock": 10
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-168",
+        "variant_id": 19779,
+        "price": "$81.42",
+        "stock": 3
+    },
+    {
+        "color": "2370 Bronze",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A24",
+        "variant_id": 18782,
+        "price": "$275.68",
+        "stock": 8
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-127",
+        "variant_id": 19609,
+        "price": "$10.00",
+        "stock": 4
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-128",
+        "variant_id": 19614,
+        "price": "$17.30",
+        "stock": 2
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-129",
+        "variant_id": 19618,
+        "price": "$29.06",
+        "stock": 3
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-130",
+        "variant_id": 19622,
+        "price": "$23.47",
+        "stock": 6
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-131",
+        "variant_id": 19627,
+        "price": "$29.06",
+        "stock": 8
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-132",
+        "variant_id": 19631,
+        "price": "$39.35",
+        "stock": 5
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-133",
+        "variant_id": 19635,
+        "price": "$49.05",
+        "stock": 1
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A19",
+        "variant_id": 18762,
+        "price": "$146.73",
+        "stock": 9
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-134",
+        "variant_id": 19639,
+        "price": "$13.96",
+        "stock": 4
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-135",
+        "variant_id": 19643,
+        "price": "$23.65",
+        "stock": 18
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-136",
+        "variant_id": 19647,
+        "price": "$39.66",
+        "stock": 1
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-137",
+        "variant_id": 19651,
+        "price": "$31.96",
+        "stock": 9
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-138",
+        "variant_id": 19656,
+        "price": "$39.66",
+        "stock": 7
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-139",
+        "variant_id": 19659,
+        "price": "$54.20",
+        "stock": 4
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-140",
+        "variant_id": 19663,
+        "price": "$68.22",
+        "stock": 4
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A20",
+        "variant_id": 18767,
+        "price": "$222.34",
+        "stock": 4
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-141",
+        "variant_id": 19667,
+        "price": "$16.49",
+        "stock": 5
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-142",
+        "variant_id": 19670,
+        "price": "$27.74",
+        "stock": 5
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-143",
+        "variant_id": 19676,
+        "price": "$46.73",
+        "stock": 9
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-144",
+        "variant_id": 19680,
+        "price": "$37.54",
+        "stock": 3
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-145",
+        "variant_id": 19684,
+        "price": "$46.73",
+        "stock": 3
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-146",
+        "variant_id": 19688,
+        "price": "$64.32",
+        "stock": 4
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-147",
+        "variant_id": 19692,
+        "price": "$81.42",
+        "stock": 5
+    },
+    {
+        "color": "2412 Bronze",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A21",
+        "variant_id": 18770,
+        "price": "$275.68",
+        "stock": 10
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-232",
+        "variant_id": 19004,
+        "price": "$10.00",
+        "stock": 8
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-233",
+        "variant_id": 19008,
+        "price": "$17.30",
+        "stock": 21
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-234",
+        "variant_id": 19012,
+        "price": "$29.06",
+        "stock": 2
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-235",
+        "variant_id": 19016,
+        "price": "$23.47",
+        "stock": 4
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-236",
+        "variant_id": 19020,
+        "price": "$29.06",
+        "stock": 4
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-237",
+        "variant_id": 19024,
+        "price": "$39.35",
+        "stock": 5
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-238",
+        "variant_id": 19028,
+        "price": "$49.05",
+        "stock": 4
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A34",
+        "variant_id": 19032,
+        "price": "$146.73",
+        "stock": 5
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-239",
+        "variant_id": 19036,
+        "price": "$13.96",
+        "stock": 4
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-240",
+        "variant_id": 19039,
+        "price": "$23.65",
+        "stock": 19
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-241",
+        "variant_id": 19042,
+        "price": "$39.66",
+        "stock": 3
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-242",
+        "variant_id": 19046,
+        "price": "$31.96",
+        "stock": 4
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-243",
+        "variant_id": 19052,
+        "price": "$39.66",
+        "stock": 1
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-244",
+        "variant_id": 19055,
+        "price": "$54.20",
+        "stock": 13
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-245",
+        "variant_id": 19060,
+        "price": "$68.22",
+        "stock": 5
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A35",
+        "variant_id": 19064,
+        "price": "$222.34",
+        "stock": 4
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-246",
+        "variant_id": 19068,
+        "price": "$16.49",
+        "stock": 6
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-247",
+        "variant_id": 19072,
+        "price": "$27.74",
+        "stock": 4
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-248",
+        "variant_id": 19076,
+        "price": "$46.73",
+        "stock": 3
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-249",
+        "variant_id": 19080,
+        "price": "$37.54",
+        "stock": 7
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-250",
+        "variant_id": 19084,
+        "price": "$46.73",
+        "stock": 2
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-251",
+        "variant_id": 19088,
+        "price": "$64.32",
+        "stock": 2
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-252",
+        "variant_id": 19092,
+        "price": "$81.42",
+        "stock": 4
+    },
+    {
+        "color": "2404 Bronze",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A36",
+        "variant_id": 19096,
+        "price": "$275.68",
+        "stock": 6
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-169",
+        "variant_id": 19783,
+        "price": "$10.00",
+        "stock": 15
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-170",
+        "variant_id": 19786,
+        "price": "$17.30",
+        "stock": 15
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-171",
+        "variant_id": 19791,
+        "price": "$29.06",
+        "stock": 6
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-172",
+        "variant_id": 19798,
+        "price": "$23.47",
+        "stock": 11
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-173",
+        "variant_id": 19802,
+        "price": "$29.06",
+        "stock": 8
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-174",
+        "variant_id": 19806,
+        "price": "$39.35",
+        "stock": 4
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-175",
+        "variant_id": 19810,
+        "price": "$49.05",
+        "stock": 12
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A25",
+        "variant_id": 18786,
+        "price": "$146.73",
+        "stock": 11
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-176",
+        "variant_id": 19814,
+        "price": "$13.96",
+        "stock": 4
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-177",
+        "variant_id": 19818,
+        "price": "$23.65",
+        "stock": 18
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-178",
+        "variant_id": 19821,
+        "price": "$39.66",
+        "stock": 1
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-179",
+        "variant_id": 19824,
+        "price": "$31.96",
+        "stock": 16
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-180",
+        "variant_id": 19828,
+        "price": "$39.66",
+        "stock": 10
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-181",
+        "variant_id": 19833,
+        "price": "$54.20",
+        "stock": 2
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-182",
+        "variant_id": 19838,
+        "price": "$68.22",
+        "stock": 6
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A26",
+        "variant_id": 18790,
+        "price": "$222.34",
+        "stock": 7
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-183",
+        "variant_id": 19842,
+        "price": "$16.49",
+        "stock": 23
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-184",
+        "variant_id": 19846,
+        "price": "$27.74",
+        "stock": 10
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-185",
+        "variant_id": 19850,
+        "price": "$46.73",
+        "stock": 3
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-186",
+        "variant_id": 19854,
+        "price": "$37.54",
+        "stock": 8
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-187",
+        "variant_id": 19858,
+        "price": "$46.73",
+        "stock": 8
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-188",
+        "variant_id": 19862,
+        "price": "$64.32",
+        "stock": 9
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-189",
+        "variant_id": 19866,
+        "price": "$81.42",
+        "stock": 4
+    },
+    {
+        "color": "2064 Gray",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A27",
+        "variant_id": 18794,
+        "price": "$275.68",
+        "stock": 7
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-190",
+        "variant_id": 19870,
+        "price": "$10.00",
+        "stock": 21
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-191",
+        "variant_id": 19874,
+        "price": "$17.30",
+        "stock": 7
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/8\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-192",
+        "variant_id": 19878,
+        "price": "$29.06",
+        "stock": 6
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/8\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-193",
+        "variant_id": 19882,
+        "price": "$23.47",
+        "stock": 10
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-194",
+        "variant_id": 19886,
+        "price": "$29.06",
+        "stock": 2
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-195",
+        "variant_id": 19890,
+        "price": "$39.35",
+        "stock": 5
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/8\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-196",
+        "variant_id": 19894,
+        "price": "$49.05",
+        "stock": 3
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/8\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A28",
+        "variant_id": 18798,
+        "price": "$146.73",
+        "stock": 11
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-197",
+        "variant_id": 19898,
+        "price": "$13.96",
+        "stock": 7
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-198",
+        "variant_id": 19902,
+        "price": "$23.65",
+        "stock": 2
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "3/16\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-199",
+        "variant_id": 19906,
+        "price": "$39.66",
+        "stock": 6
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "3/16\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-200",
+        "variant_id": 19910,
+        "price": "$31.96",
+        "stock": 3
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-201",
+        "variant_id": 19914,
+        "price": "$39.66",
+        "stock": 3
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-202",
+        "variant_id": 19918,
+        "price": "$54.20",
+        "stock": 4
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "3/16\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-203",
+        "variant_id": 19922,
+        "price": "$68.22",
+        "stock": 6
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "3/16\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A29",
+        "variant_id": 18801,
+        "price": "$222.34",
+        "stock": 4
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 12\"",
+        "sku": "PLA-021-204",
+        "variant_id": 19926,
+        "price": "$16.49",
+        "stock": 5
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 24\"",
+        "sku": "PLA-021-205",
+        "variant_id": 19930,
+        "price": "$27.74",
+        "stock": 17
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/4\"",
+        "size": "12\" \u00d7 48\"",
+        "sku": "PLA-021-206",
+        "variant_id": 19934,
+        "price": "$46.73",
+        "stock": 9
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/4\"",
+        "size": "18\" \u00d7 24\"",
+        "sku": "PLA-021-207",
+        "variant_id": 19937,
+        "price": "$37.54",
+        "stock": 2
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 24\"",
+        "sku": "PLA-021-208",
+        "variant_id": 19940,
+        "price": "$46.73",
+        "stock": 5
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 36\"",
+        "sku": "PLA-021-209",
+        "variant_id": 19943,
+        "price": "$64.32",
+        "stock": 5
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/4\"",
+        "size": "24\" \u00d7 48\"",
+        "sku": "PLA-021-210",
+        "variant_id": 19946,
+        "price": "$81.42",
+        "stock": 11
+    },
+    {
+        "color": "2074 Gray",
+        "thickness": "1/4\"",
+        "size": "48\" \u00d7 96\"",
+        "sku": "PLA-021-A30",
+        "variant_id": 18805,
+        "price": "$275.68",
+        "stock": 11
+    }
+]
